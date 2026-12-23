@@ -21,6 +21,7 @@ My own skills:
 - **ste-readme**: Style and format for README and findings files, with captioned figures. A findings file also follows `wait-what`.
 - **wait-what**: User-only skill. It re-pitches the last message with context, STE, and terms from `GLOSSARY.md`.
 - **karpathy-guidelines**: Rules that keep code changes small and verifiable.
+- **md2pdf**: Markdown to PDF with one command (`scripts/md2pdf.sh`), at minimal token cost. The agent does not read the file or the PDF. It needs `python3` with `markdown`, and `weasyprint`. It does not render Mermaid diagrams.
 
 Skills from other authors (see each folder for its license):
 
